@@ -1,0 +1,10 @@
+[package]
+name = "borrow-trait"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "borrow-trait"
+path = "main.rs"
